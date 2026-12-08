@@ -1,0 +1,18 @@
+{
+  "expected_dns_requests": 10,
+  "observed_dns_requests": 10,
+  "classified_windows": 10,
+  "benign_predictions": 0,
+  "ddos_predictions": 10,
+  "observed_false_alarm_rate": 1.0,
+  "mean_acquisition_ms": 11.387181282043457,
+  "mean_pipeline_ms": 0.4314466,
+  "ground_truth_expected": "BENIGN",
+  "dig_confirmation_required": true,
+  "model_modified": false,
+  "threshold_modified": false,
+  "scaler_modified": false,
+  "payload_content_saved": false,
+  "source_flow_equivalence_verified": false,
+  "individual_records_omitted_for_sharing": true
+}

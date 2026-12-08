@@ -1,0 +1,14 @@
+{
+  "expected_connections": 10,
+  "observed_connections": 10,
+  "classified_windows": 10,
+  "benign_predictions": 0,
+  "ddos_predictions": 10,
+  "ground_truth_expected": "BENIGN",
+  "curl_confirmation_required": true,
+  "model_modified": false,
+  "threshold_modified": false,
+  "scaler_modified": false,
+  "payload_content_saved": false,
+  "individual_records_omitted_for_sharing": true
+}

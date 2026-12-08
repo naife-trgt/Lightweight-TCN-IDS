@@ -1,0 +1,99 @@
+{
+    "platform": "Linux-6.19.14+kali-amd64-x86_64-with-glibc2.43",
+    "onnxruntime_version": "1.32.0",
+    "logical_cpu_count": 4,
+    "model_size_bytes": 11932,
+    "test_samples": 285008,
+    "threshold": 0.25,
+    "single_window_benchmark": {
+        "measurements": 5000,
+        "mean_ms": 0.044254465400000005,
+        "std_ms": 0.02189810199103116,
+        "min_ms": 0.036279,
+        "p50_ms": 0.0395515,
+        "p95_ms": 0.06396665000000004,
+        "p99_ms": 0.12348211000000016,
+        "max_ms": 0.60466,
+        "average_process_cpu_percent": 118.25755650278066,
+        "observed_peak_rss_mib": 142.19921875
+    },
+    "batch_benchmarks": [
+        {
+            "batch_size": 32,
+            "repetitions": [
+                {
+                    "elapsed_seconds": 1.0151838920000955,
+                    "windows_per_second": 280745.19527539273,
+                    "average_process_cpu_percent": 198.97872847649654
+                },
+                {
+                    "elapsed_seconds": 0.8769015220000256,
+                    "windows_per_second": 325017.1117846363,
+                    "average_process_cpu_percent": 199.5663088836501
+                },
+                {
+                    "elapsed_seconds": 0.845180437000181,
+                    "windows_per_second": 337215.5666683267,
+                    "average_process_cpu_percent": 199.95730213519346
+                }
+            ],
+            "median_windows_per_second": 325017.1117846363,
+            "confusion_matrix_match": true
+        },
+        {
+            "batch_size": 512,
+            "repetitions": [
+                {
+                    "elapsed_seconds": 0.5376136949998909,
+                    "windows_per_second": 530135.3046820317,
+                    "average_process_cpu_percent": 199.02766799871358
+                },
+                {
+                    "elapsed_seconds": 0.5192739540002549,
+                    "windows_per_second": 548858.6473564205,
+                    "average_process_cpu_percent": 198.35387314640738
+                },
+                {
+                    "elapsed_seconds": 0.5266734940000788,
+                    "windows_per_second": 541147.4153281717,
+                    "average_process_cpu_percent": 199.36450418745463
+                }
+            ],
+            "median_windows_per_second": 541147.4153281717,
+            "confusion_matrix_match": true
+        },
+        {
+            "batch_size": 4096,
+            "repetitions": [
+                {
+                    "elapsed_seconds": 0.4671012389999305,
+                    "windows_per_second": 610163.2284474467,
+                    "average_process_cpu_percent": 199.1003068180982
+                },
+                {
+                    "elapsed_seconds": 0.4700035639998532,
+                    "windows_per_second": 606395.4017167602,
+                    "average_process_cpu_percent": 199.99848341581793
+                },
+                {
+                    "elapsed_seconds": 0.4739660299997013,
+                    "windows_per_second": 601325.7954376596,
+                    "average_process_cpu_percent": 200.43630553029294
+                }
+            ],
+            "median_windows_per_second": 606395.4017167602,
+            "confusion_matrix_match": true
+        }
+    ],
+    "confusion_matrix": {
+        "tn": 12637,
+        "fp": 170,
+        "fn": 2,
+        "tp": 272199
+    },
+    "live_network_capture": false,
+    "external_generalization_verified": false,
+    "model_modified": false,
+    "threshold_modified": false,
+    "scaler_modified": false
+}

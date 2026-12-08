@@ -1,0 +1,51 @@
+{
+    "interface": "eth0",
+    "duration_seconds": 30,
+    "feature_order": [
+        "Packet Length",
+        "Payload Length",
+        "TTL",
+        "IAT"
+    ],
+    "total_packets": 41,
+    "valid_packets": 41,
+    "skipped_packets": 0,
+    "tcp_packets": 35,
+    "udp_packets": 6,
+    "ip_length_above_mtu": 0,
+    "skip_reasons": {
+        "non_ipv4": 0,
+        "fragmented_packet": 0,
+        "unsupported_transport": 0,
+        "truncated_ip_packet": 0,
+        "invalid_timestamp": 0,
+        "invalid_ttl": 0,
+        "invalid_payload_length": 0
+    },
+    "feature_summary": {
+        "packet_length": {
+            "min": 54,
+            "max": 1514,
+            "mean": 274.0975609756098
+        },
+        "payload_length": {
+            "min": 0,
+            "max": 1460,
+            "mean": 221.26829268292684
+        },
+        "ttl": {
+            "min": 64,
+            "max": 128,
+            "mean": 96.78048780487805
+        },
+        "ip_length": {
+            "min": 40,
+            "max": 1500,
+            "mean": 258.7317073170732
+        }
+    },
+    "payload_content_saved": false,
+    "model_inference_used": false,
+    "live_flow_iat_calculated": false,
+    "zero_payload_packets": 9
+}

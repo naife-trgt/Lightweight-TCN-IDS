@@ -1,0 +1,37 @@
+{
+  "interface": "eth0",
+  "capture_seconds": 30.031784919000074,
+  "window_size": 2,
+  "feature_order": [
+    "Packet Length",
+    "Payload Length",
+    "TTL",
+    "IAT"
+  ],
+  "window_shape": [
+    1,
+    4,
+    2
+  ],
+  "idle_timeout_seconds": 60.0,
+  "max_flows": 10000,
+  "total_packets": 49,
+  "valid_packets": 40,
+  "skipped_packets": 9,
+  "flows_created": 4,
+  "windows_created": 4,
+  "tcp_windows": 1,
+  "udp_windows": 3,
+  "packets_after_window": 32,
+  "negative_iat_packets": 0,
+  "timeout_resets": 0,
+  "capacity_evictions": 0,
+  "tcp_sessions_closed": 1,
+  "tracked_flows_at_end": 3,
+  "mean_acquisition_ms": 46.70482873916626,
+  "max_acquisition_ms": 90.5008316040039,
+  "source_flow_equivalence_verified": false,
+  "model_inference_used": false,
+  "payload_content_saved": false,
+  "individual_records_omitted_for_sharing": true
+}

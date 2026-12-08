@@ -1,0 +1,12 @@
+{
+    "interface": "eth0",
+    "capture_seconds": 30.044446220999816,
+    "total_packets": 41,
+    "ipv4_packets": 41,
+    "tcp_packets": 35,
+    "udp_packets": 6,
+    "other_packets": 0,
+    "observed_packets_per_second": 1.3646448897215055,
+    "model_inference_used": false,
+    "packet_payload_saved": false
+}

@@ -1,0 +1,21 @@
+{
+    "platform": "Linux-6.19.14+kali-amd64-x86_64-with-glibc2.43",
+    "onnxruntime_version": "1.32.0",
+    "test_samples": 285008,
+    "threshold": 0.25,
+    "accuracy": 0.9993965081681918,
+    "balanced_accuracy": 0.9933593308510649,
+    "macro_f1": 0.9964623711910778,
+    "attack_recall": 0.9999926524884185,
+    "fpr": 0.013273990786288749,
+    "tn": 12637,
+    "fp": 170,
+    "fn": 2,
+    "tp": 272199,
+    "prediction_agreement": 1.0,
+    "different_predictions": 0,
+    "max_logit_difference": 2.562999725341797e-06,
+    "numerical_match": true,
+    "batch_pipeline_seconds": 0.47959117200002765,
+    "live_network_capture": false
+}

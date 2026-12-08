@@ -1,0 +1,22 @@
+# Local data and environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.pkl
+*.pcap
+*.pcapng
+*.npz
+*.npy
+*.zip
+*.sha256
+ids_logs/
+kali/*_report.json
+!kali/onnx_verification_report.json
+!kali/performance_report.json
+kali/kali_system_information.txt
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+{
+  "interface": "eth0",
+  "capture_seconds": 60.031417048000094,
+  "model": "lightweight_tcn_w2.onnx",
+  "threshold": 0.25,
+  "window_size": 2,
+  "total_packets": 84,
+  "valid_packets": 84,
+  "skipped_packets": 0,
+  "flow_statistics": {
+    "total_packets": 84,
+    "valid_packets": 84,
+    "flows_created": 9,
+    "windows_created": 9,
+    "udp_windows": 7,
+    "tcp_windows": 2,
+    "packets_after_window": 66,
+    "tcp_sessions_closed": 2
+  },
+  "classified_windows": 9,
+  "benign_predictions": 0,
+  "ddos_predictions": 9,
+  "pipeline_latency_ms": {
+    "count": 9,
+    "mean": 0.4133834444444444,
+    "median": 0.367344,
+    "p95": 0.7328394,
+    "max": 0.758005
+  },
+  "acquisition_latency_ms": {
+    "count": 9,
+    "mean": 75.70664087931316,
+    "median": 83.89616012573242,
+    "p95": 134.82842445373535,
+    "max": 147.77350425720215
+  },
+  "average_process_cpu_percent": 0.3997906626260383,
+  "observed_peak_rss_mib": 131.71875,
+  "live_network_capture": true,
+  "ground_truth_available": false,
+  "automatic_blocking": false,
+  "payload_content_saved": false,
+  "external_generalization_verified": false,
+  "source_flow_equivalence_verified": false,
+  "known_false_alarm_limitation": true,
+  "experimental_prototype": true,
+  "model_modified": false,
+  "threshold_modified": false,
+  "scaler_modified": false
+}

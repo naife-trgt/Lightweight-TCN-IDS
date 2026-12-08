@@ -1,0 +1,19 @@
+{
+  "analysis_type": "offline_feature_sensitivity",
+  "captured_window_count": 4,
+  "reference_split": "TEST",
+  "reference_label": "BENIGN",
+  "feature_group_sensitivity": {
+    "Length_and_Payload": 0.15104541182518005,
+    "TTL": 0.7965461611747742,
+    "IAT": 2.75694190710783
+  },
+  "synthetic_diagnostic_only": true,
+  "model_modified": false,
+  "threshold_modified": false,
+  "scaler_modified": false,
+  "original_data_modified": false,
+  "live_network_capture": false,
+  "external_generalization_verified": false,
+  "individual_records_omitted_for_sharing": true
+}

@@ -1,0 +1,169 @@
+{
+    "test_confusion_matrix_match": true,
+    "confusion_matrix": {
+        "tn": 12637,
+        "fp": 170,
+        "fn": 2,
+        "tp": 272199
+    },
+    "reference_benign": {
+        "TCP": {
+            "packet_length_bytes": {
+                "count": 9000,
+                "min": 60.0,
+                "mean": 67.2268888888889,
+                "median": 66.0,
+                "p95": 66.0,
+                "p99": 85.0,
+                "max": 2814.0
+            },
+            "payload_length_bytes": {
+                "count": 9000,
+                "min": 0.0,
+                "mean": 1.6437777777777778,
+                "median": 0.0,
+                "p95": 0.0,
+                "p99": 31.0,
+                "max": 2760.0
+            },
+            "ttl": {
+                "count": 9000,
+                "min": 54.0,
+                "mean": 129.92888888888888,
+                "median": 128.0,
+                "p95": 128.0,
+                "p99": 230.0,
+                "max": 246.0
+            },
+            "second_packet_iat_ms": {
+                "count": 4500,
+                "min": 0.0,
+                "mean": 0.0029872258504231772,
+                "median": 0.0021457672119140625,
+                "p95": 0.0030994415283203125,
+                "p99": 0.0438690185546875,
+                "max": 0.13494491577148438
+            }
+        },
+        "UDP": {
+            "packet_length_bytes": {
+                "count": 16614,
+                "min": 66.0,
+                "mean": 81.47068737209582,
+                "median": 81.0,
+                "p95": 92.0,
+                "p99": 125.0,
+                "max": 342.0
+            },
+            "payload_length_bytes": {
+                "count": 16614,
+                "min": 24.0,
+                "mean": 39.470687372095824,
+                "median": 39.0,
+                "p95": 50.0,
+                "p99": 83.0,
+                "max": 300.0
+            },
+            "ttl": {
+                "count": 16614,
+                "min": 1.0,
+                "mean": 127.83869026122547,
+                "median": 128.0,
+                "p95": 128.0,
+                "p99": 128.0,
+                "max": 128.0
+            },
+            "second_packet_iat_ms": {
+                "count": 8307,
+                "min": 0.0,
+                "mean": 0.0032323555092784607,
+                "median": 0.00286102294921875,
+                "p95": 0.0040531158447265625,
+                "p99": 0.04410743713378906,
+                "max": 0.10395050048828125
+            }
+        }
+    },
+    "captured_windows": {
+        "TCP": {
+            "packet_length_bytes": {
+                "count": 2,
+                "min": 60.0,
+                "mean": 67.0,
+                "median": 67.0,
+                "p95": 73.3,
+                "p99": 73.86,
+                "max": 74.0
+            },
+            "payload_length_bytes": {
+                "count": 2,
+                "min": 0.0,
+                "mean": 1.0,
+                "median": 1.0,
+                "p95": 1.9,
+                "p99": 1.98,
+                "max": 2.0
+            },
+            "ttl": {
+                "count": 2,
+                "min": 64.0,
+                "mean": 96.0,
+                "median": 96.0,
+                "p95": 124.8,
+                "p99": 127.36,
+                "max": 128.0
+            },
+            "second_packet_iat_ms": {
+                "count": 1,
+                "min": 90.5008316040039,
+                "mean": 90.5008316040039,
+                "median": 90.5008316040039,
+                "p95": 90.5008316040039,
+                "p99": 90.5008316040039,
+                "max": 90.5008316040039
+            }
+        },
+        "UDP": {
+            "packet_length_bytes": {
+                "count": 6,
+                "min": 68.0,
+                "mean": 104.66666666666667,
+                "median": 90.0,
+                "p95": 168.0,
+                "p99": 177.60000000000002,
+                "max": 180.0
+            },
+            "payload_length_bytes": {
+                "count": 6,
+                "min": 26.0,
+                "mean": 62.666666666666664,
+                "median": 48.0,
+                "p95": 126.0,
+                "p99": 135.60000000000002,
+                "max": 138.0
+            },
+            "ttl": {
+                "count": 6,
+                "min": 64.0,
+                "mean": 96.0,
+                "median": 96.0,
+                "p95": 128.0,
+                "p99": 128.0,
+                "max": 128.0
+            },
+            "second_packet_iat_ms": {
+                "count": 3,
+                "min": 7.012128829956055,
+                "mean": 32.10616111755371,
+                "median": 8.418560028076172,
+                "p95": 73.64087104797363,
+                "p99": 79.43840980529785,
+                "max": 80.8877944946289
+            }
+        }
+    },
+    "model_modified": false,
+    "threshold_modified": false,
+    "scaler_modified": false,
+    "ground_truth_live_available": false
+}

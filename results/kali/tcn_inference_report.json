@@ -1,0 +1,19 @@
+{
+  "model": "lightweight_tcn_w2.onnx",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "onnxruntime_version": "1.32.0",
+  "threshold": 0.25,
+  "logit_threshold": -1.0986122886681098,
+  "session_load_ms": 5.686022,
+  "tested_windows": 4,
+  "benign_predictions": 0,
+  "ddos_predictions": 4,
+  "mean_pipeline_ms": 0.08017574999999999,
+  "batch_single_agreement": true,
+  "source_flow_equivalence_verified": false,
+  "ground_truth_available": false,
+  "live_network_capture": false,
+  "individual_records_omitted_for_sharing": true
+}
