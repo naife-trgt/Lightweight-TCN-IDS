@@ -1,0 +1,16 @@
+{
+    "model": "Lightweight TCN",
+    "window": 2,
+    "best_epoch": 17,
+    "used_training_samples": 251274,
+    "unique_training_inputs": 23867,
+    "udp_attacks_seen_at_best_epoch": 237969,
+    "validation_seen_inputs": 83458,
+    "validation_unseen_inputs": 12222,
+    "conflicting_training_inputs": 0,
+    "affected_training_samples": 0,
+    "decision_threshold": 0.5,
+    "test_evaluated": false,
+    "tcn_retrained": false,
+    "decision_threshold_changed": false
+}

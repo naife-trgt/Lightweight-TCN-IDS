@@ -1,0 +1,7 @@
+candidate,window,total_eligible_flows,minimum_eligible_flows,minimum_eligible_connections,all_classes_present
+A,2,1212454,380,333,True
+A,4,321469,1,1,True
+A,8,115097,0,0,False
+B,2,1210281,340,297,True
+B,4,321124,323,297,True
+B,8,115041,2,2,True

@@ -1,0 +1,43 @@
+{
+    "dataset": "CIC-DDoS2019 derived packet data",
+    "model": "Lightweight TCN",
+    "task": "binary_classification",
+    "selected_candidate": "B",
+    "split_method": "chronological_connection_grouped",
+    "train_end_utc": "2018-12-01T17:00:00Z",
+    "validation_end_utc": "2018-12-01T17:30:00Z",
+    "window_sizes": [
+        2,
+        4
+    ],
+    "primary_window": 2,
+    "comparison_window": 4,
+    "label_mapping": {
+        "BENIGN": 0,
+        "DDOS_CANDIDATE": 1
+    },
+    "expected_splits": {
+        "TRAIN": 829593,
+        "VAL": 95680,
+        "TEST": 285008,
+        "EXCLUDED": 28143
+    },
+    "expected_windows": {
+        "2": {
+            "TRAIN": 829593,
+            "VAL": 95680,
+            "TEST": 285008
+        },
+        "4": {
+            "TRAIN": 183366,
+            "VAL": 38896,
+            "TEST": 98862
+        }
+    },
+    "connection_overlap": 0,
+    "flow_fingerprint_overlap": 0,
+    "chronological_check": true,
+    "normalization_fitted": false,
+    "model_trained": false,
+    "test_distribution_resampled": false
+}

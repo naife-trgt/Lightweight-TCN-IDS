@@ -1,0 +1,3 @@
+protocol,total_flows,total_packets,duplicate_groups,flows_in_duplicate_groups,duplicate_excess,multiclass_conflicts,binary_conflicts,attack_type_only_conflicts,binary_conflict_flows,binary_conflict_packets,unique_connections,multiple_flow_connections,mixed_binary_connections,cross_hour_connections,elapsed_seconds
+TCP,220756,1816483,7529,15064,7535,0,0,0,0,0,200952,14761,0,67,5.697955131530762
+UDP,1026677,9126536,1408,2882,1474,125,0,125,0,0,723688,140762,0,70676,15.623044490814209

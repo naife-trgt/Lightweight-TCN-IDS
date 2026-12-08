@@ -1,0 +1,24 @@
+protocol,feature,observed,missing,nonfinite,out_of_range,min,max,missing_column_packets
+TCP,Packet Length,1816483,0,0,0,60.0,38014.0,0
+TCP,Payload Length,1816483,0,0,0,0.0,37960.0,0
+TCP,TTL,1816483,0,0,0,14.0,247.0,0
+TCP,Fragment Offset,1816483,0,0,0,0.0,0.0,0
+TCP,IP Proto,1816483,0,0,0,6.0,6.0,0
+TCP,Source Port,1816483,0,0,0,3.0,65535.0,0
+TCP,Destination Port,1816483,0,0,0,1.0,65535.0,0
+TCP,FIN Flag,1816483,0,0,0,0.0,1.0,0
+TCP,SYN Flag,1816483,0,0,0,0.0,1.0,0
+TCP,RST Flag,1816483,0,0,0,0.0,1.0,0
+TCP,ACK Flag,1816483,0,0,0,0.0,1.0,0
+TCP,PSH Flag,1816483,0,0,0,0.0,1.0,0
+TCP,URG Flag,1816483,0,0,0,0.0,0.0,0
+TCP,Window Size,1816483,0,0,0,0.0,65535.0,0
+TCP,Header Length,1816483,0,0,0,20.0,56.0,0
+TCP,Segment Size,1816483,0,0,0,26.0,37980.0,0
+UDP,Packet Length,9126536,0,0,0,60.0,1514.0,0
+UDP,Payload Length,9126536,0,0,0,18.0,1472.0,0
+UDP,TTL,9126536,0,0,0,1.0,255.0,0
+UDP,Fragment Offset,9126536,0,0,0,0.0,0.0,0
+UDP,IP Proto,9126536,0,0,0,17.0,17.0,0
+UDP,Source Port,9126536,0,0,0,53.0,65534.0,0
+UDP,Destination Port,9126536,0,0,0,1.0,65535.0,0

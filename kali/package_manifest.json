@@ -1,0 +1,18 @@
+{
+    "model": "LightweightTCN-W2",
+    "window_size": 2,
+    "decision_threshold": 0.25,
+    "files": {
+        "lightweight_tcn_w2.onnx": "1e76368b1e859a6319320e5e16f0df4bbea8b20603d8e6fbdb41b06bdf6d9cfb",
+        "w2_scaler.json": "ac6c270be1f246fcbe59c7570ff956d09da3bb057717f74e6b1b8436d2b7a6fa",
+        "deployment_config.json": "d956add7fe84eddce6ad9d0f96e4121e2d4f261d976707049b754fb1a993f414",
+        "onnx_verification_report.json": "857561a8f61b998e8c30b66514151a7bae0885f87fb32c50634b2970f71df735",
+        "w2_test_raw.npz": "872e82d0b6885c80e6eb6622e2209e2bcae415cc6d76bb0131caaef0fc01074d",
+        "w2_reference_predictions.npz": "f87dfbeff2e6b355ec8f583f2840ec977197d18d31e1c73a55d1f3006344b1a4",
+        "final_test_metrics.csv": "d7b608364b8dd76e7811d3fcfc58b81a744f8448ec326715000a8c7af01a4033",
+        "performance_report.json": "866fcc717d538b62f6c07e907ac0f7914ebe83c96160e547471e23de347ea87d",
+        "packet_acquisition_delay.csv": "3b57a8b92517fa6f6adc8c03f899689d8103cdc0ec4f0bc6548ea88ce5210c7c",
+        "verify_kali.py": "5fec6e60227f96eceec5ae0b23a4a380be7446ad4ffc242ba4c9e65e3cd41e3a",
+        "requirements.txt": "d23f220085b490498d358ef54b35e38e20c9c315ef7d024042347c3211758440"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "window": 4,
+    "feature_order": [
+        "Packet Length",
+        "Payload Length",
+        "TTL",
+        "IAT"
+    ],
+    "layout": "N,C,L",
+    "dtype": "float32",
+    "iat_input_unit": "seconds",
+    "iat_scale": 1000000.0,
+    "iat_transform": "log1p",
+    "normalization": "standardization",
+    "fit_split": "TRAIN",
+    "mean": [
+        416.30944122683593,
+        373.67589411341254,
+        57.304008104010556,
+        2.208359944410123
+    ],
+    "std": [
+        113.2962509973325,
+        115.29867661245918,
+        32.0522630493633,
+        3.610188658736949
+    ],
+    "ddof": 0,
+    "class_resampling": false
+}

@@ -1,0 +1,39 @@
+{
+    "feature_names": [
+        "Packet Length",
+        "Payload Length",
+        "TTL",
+        "IAT"
+    ],
+    "feature_count": 4,
+    "window_sizes": [
+        2,
+        4
+    ],
+    "primary_window": 2,
+    "layout": "N,C,L",
+    "dtype": "float32",
+    "iat_unit": "seconds",
+    "first_packet_iat": 0.0,
+    "window_type": "first_observed_packets",
+    "label_mapping": {
+        "BENIGN": 0,
+        "DDOS_CANDIDATE": 1
+    },
+    "expected_samples": {
+        "2": {
+            "TRAIN": 829593,
+            "VAL": 95680,
+            "TEST": 285008
+        },
+        "4": {
+            "TRAIN": 183366,
+            "VAL": 38896,
+            "TEST": 98862
+        }
+    },
+    "normalization_applied": false,
+    "resampling_applied": false,
+    "packet_fingerprint_overlap": 0,
+    "model_trained": false
+}

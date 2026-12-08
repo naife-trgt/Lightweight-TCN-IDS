@@ -1,0 +1,44 @@
+{
+    "model": "LightweightTCN",
+    "model_file": "lightweight_tcn_w2.onnx",
+    "model_sha256": "1e76368b1e859a6319320e5e16f0df4bbea8b20603d8e6fbdb41b06bdf6d9cfb",
+    "source_model_sha256": "81294397597a7f99434a3752a4bd53de88ebf4800b2479cf713e5196ee8f62f0",
+    "scaler_file": "w2_scaler.json",
+    "scaler_sha256": "ac6c270be1f246fcbe59c7570ff956d09da3bb057717f74e6b1b8436d2b7a6fa",
+    "window_size": 2,
+    "input_features": 4,
+    "feature_order": [
+        "Packet Length",
+        "Payload Length",
+        "TTL",
+        "IAT"
+    ],
+    "input_name": "packet_window",
+    "input_layout": "N,C,L",
+    "input_shape": [
+        "batch_size",
+        4,
+        2
+    ],
+    "input_dtype": "float32",
+    "output_name": "logits",
+    "output_type": "binary_logit",
+    "input_normalization_required": true,
+    "decision_threshold": 0.25,
+    "logit_threshold": -1.0986122886681098,
+    "class_mapping": {
+        "0": "BENIGN",
+        "1": "DDOS"
+    },
+    "parameter_count": 1153,
+    "checkpoint_epoch": 17,
+    "onnx_opset": 17,
+    "onnx_ir_version": 8,
+    "onnx_file_bytes": 11932,
+    "pytorch_version": "2.14.1+cpu",
+    "onnx_version": "1.23.2",
+    "onnxruntime_version": "1.32.0",
+    "execution_provider": "CPUExecutionProvider",
+    "model_retrained": false,
+    "threshold_changed": false
+}

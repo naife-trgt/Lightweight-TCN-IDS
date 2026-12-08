@@ -1,0 +1,26 @@
+{
+    "model_family": "LightweightTCN",
+    "primary_model": "TCN-W2",
+    "comparison_model": "TCN-W4",
+    "threshold_selection_split": "validation",
+    "threshold_config_sha256": "872c32d3d47046cba6506d531f62a54e7f4931ea2afaa7555a7bf2cc43571df8",
+    "test_resampling": false,
+    "test_training": false,
+    "test_threshold_optimization": false,
+    "models": {
+        "2": {
+            "window": 2,
+            "threshold": 0.25,
+            "checkpoint_epoch": 17,
+            "model_sha256": "81294397597a7f99434a3752a4bd53de88ebf4800b2479cf713e5196ee8f62f0",
+            "scaler_sha256": "ac6c270be1f246fcbe59c7570ff956d09da3bb057717f74e6b1b8436d2b7a6fa"
+        },
+        "4": {
+            "window": 4,
+            "threshold": 0.7,
+            "checkpoint_epoch": 8,
+            "model_sha256": "aeb17c275903072e8b87aae9684ac71c3a7d6cc2045eda61598c6d435b4b6f97",
+            "scaler_sha256": "defb33496890a19ea15065e3b8ca2402add58c70b29fa95a35b991e138b9778f"
+        }
+    }
+}

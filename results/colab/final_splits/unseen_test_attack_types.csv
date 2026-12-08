@@ -1,0 +1,7 @@
+protocol,audit_label,TRAIN,VAL,TEST,EXCLUDED
+TCP,syn,0,0,104961,4561
+TCP,tftp,0,0,6477,1793
+TCP,udp-lag,0,25513,54851,4406
+TCP,webddos,0,127,4,16
+UDP,syn,0,0,26,2
+UDP,tftp,0,0,105882,6884

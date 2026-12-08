@@ -1,0 +1,3 @@
+protocol,original_flows,selected_flows,excluded_flow_candidates,original_packets,selected_flow_packets,excluded_flow_packets,binary_conflicts,inconsistent_duplicate_groups,ambiguous_attack_type_groups,remaining_duplicate_fingerprints
+TCP,220756,213221,7535,1816483,1278810,537673,0,0,0,0
+UDP,1026677,1025203,1474,9126536,9088450,38086,0,0,125,0

@@ -1,0 +1,7 @@
+protocol,split_a,split_b,shared_packet_fingerprints
+TCP,TRAIN,VAL,0
+TCP,TRAIN,TEST,0
+TCP,VAL,TEST,0
+UDP,TRAIN,VAL,0
+UDP,TRAIN,TEST,0
+UDP,VAL,TEST,0
